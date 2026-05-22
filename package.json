@@ -1,0 +1,14 @@
+{
+  "name": "toolbar-repo-json-repro",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Reproduces vercel/vercel#15286: @vercel/toolbar local proxy fails when .vercel/repo.json has per-project orgId but no top-level orgId",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=packages/web-app",
+    "build": "npm run build --workspace=packages/web-app",
+    "start": "npm run start --workspace=packages/web-app"
+  }
+}

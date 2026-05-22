@@ -1,0 +1,11 @@
+{
+  "remoteName": "origin",
+  "projects": [
+    {
+      "id": "prj_FAKEpRoJeCtIdForReproOnly0000000",
+      "name": "toolbar-repo-json-repro",
+      "directory": "packages/web-app",
+      "orgId": "team_FAKEoRgIdForReproOnly0000000000"
+    }
+  ]
+}
